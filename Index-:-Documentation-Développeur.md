@@ -44,3 +44,9 @@ Cette page est conçue pour présenter le projet et organiser la navigation de m
 * La cohérence du design avec le reste du site.
 * La clarté de la navigation pour les utilisateurs.
 * La flexibilité du code pour faciliter les futures modifications. 
+
+## Contact
+
+Responsable du projet : **Thomas Lebarbé**
+
+Université Grenoble Alpes -> https://www.univ-grenoble-alpes.fr/thomas-lebarbe-538931.kjsp
