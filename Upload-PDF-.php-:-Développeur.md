@@ -43,7 +43,7 @@ S'il ne peut pas être déplacé, un message d'erreur est affiché.
   - La classe associée
   - La date d'upload
 
-### 7. Redirection vers la page de visualisation
+**7. Redirection vers la page de visualisation**
 
 Si tout s'est bien passé, l'utilisateur est redirigé vers la page de visualisation des PDFs.
 
