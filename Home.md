@@ -1,4 +1,4 @@
-# Projet ARGILES - Documentation  
+# Projet ARGILES 
 
 ## Présentation du projet  
 Le projet **ARGILES** (*Analyse des Ressentis auprès de Jeunes Lecteurs Scolaires*) est une plateforme conçue pour collecter, stocker et analyser les avis des élèves de collège et lycée sur deux œuvres littéraires :  
@@ -36,9 +36,9 @@ Les élèves rédigent leurs avis à travers un questionnaire structuré. Les r�
 ## Structure du projet  
 
 - `index.html` → Page principale du projet.  
-- `upload.html` → Page d'upload des fichiers XML et PDF.  
-- `upload_xml.php` → Script PHP pour traiter les fichiers XML.  
-- `upload_pdf.php` → Script PHP pour stocker les fichiers PDF.  
+- `upload.html` → Page d'upload des fichiers XML.  
+- `upload_xml.php` → Script PHP pour traiter les fichiers XML et stocker les infos dans la BDD.  
+- `login.php` → Script PHP pour accéder à la page de téléchargement de façon protégé.  
 - `database_visualization.php` → Page pour explorer les données XML enregistrées.  
 - `pdf_visualization.php` → Page pour consulter les scans PDF des copies des élèves.  
 - `pdfs/` → Dossier contenant les fichiers PDF des copies manuscrites.  
@@ -49,7 +49,7 @@ Les élèves rédigent leurs avis à travers un questionnaire structuré. Les r�
 ## Licence  
 
 Ce projet est sous licence **Creative Commons BY-NC-SA 4.0**.  
-Détails de la licence : https://creativecommons.org/licenses/by-nc-sa/4.0/)
+Détails de la licence : https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Contact  
 
