@@ -41,15 +41,18 @@ Les élèves rédigent leurs avis à travers un questionnaire structuré. Les r�
 - `upload_pdf.php` → Script PHP pour stocker les fichiers PDF.  
 - `database_visualization.php` → Page pour explorer les données XML enregistrées.  
 - `pdf_visualization.php` → Page pour consulter les scans PDF des copies des élèves.  
-- `pdfs/` → Dossier contenant les fichiers PDF téléversés.  
+- `pdfs/` → Dossier contenant les fichiers PDF des copies manuscrites.  
+- `imgs/` → Dossier contenant des images pour le site.  
+- `xmls/` → Dossier contenant les fichiers XML téléversés.
+- `utils/` → Dossier contenant les fichiers Python pour les analyses NLP.  
 
 ## Licence  
 
 Ce projet est sous licence **Creative Commons BY-NC-SA 4.0**.  
-Détails de la licence : https://creativecommons.org/licenses/by-nc-sa/4.0/)](https://creativecommons.org/licenses/by-nc-sa/4.0/
+Détails de la licence : https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## Contact  
 
 **Responsable du projet** : Thomas Lebarbé
  
-Université Grenoble Alpes → https://www.univ-grenoble-alpes.fr/thomas-lebarbe-538931.kjsp)](https://www.univ-grenoble-alpes.fr/thomas-lebarbe-538931.kjsp
+Université Grenoble Alpes → https://www.univ-grenoble-alpes.fr/thomas-lebarbe-538931.kjsp
