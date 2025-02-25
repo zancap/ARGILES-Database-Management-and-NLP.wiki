@@ -19,14 +19,14 @@ Les élèves rédigent leurs avis à travers un questionnaire structuré. Les r�
 ### Ajout et gestion des données  
 
 - **Téléversement des fichiers XML** contenant les réponses des élèves.  
-- **Téléversement des fichiers PDF** des scans des copies manuscrites.  
-- Stockage structuré des données dans une **base MySQL** (séparée pour chaque œuvre).  
+- Stockage structuré des données dans une **base MySQL** (séparée pour chaque œuvre). 
 
 ### Visualisation des données  
 
-- **Exploration des textes** via une table dynamique avec des filtres par **ouvrage**, **groupe scolaire**, et **type de question**.  
+- **Exploration des textes** via une table dynamique avec des filtres.  
 - **Affichage des scans des copies originales** dans un visualiseur PDF.  
-- **Affichage des métadonnées** liées aux réponses des élèves (ID, groupe, aperçu de l'idée, etc.).  
+- **Affichage des métadonnées** liées aux réponses des élèves (ID, groupe, aperçu de l'idée, etc.).
+- **Exploration détaillée et analyses statistiques** pour en savoir plus sur les données collectées.
 
 ### Consultation et Analyse  
 
@@ -39,12 +39,15 @@ Les élèves rédigent leurs avis à travers un questionnaire structuré. Les r�
 - `upload.html` → Page d'upload des fichiers XML.  
 - `upload_xml.php` → Script PHP pour traiter les fichiers XML et stocker les infos dans la BDD.  
 - `login.php` → Script PHP pour accéder à la page de téléchargement de façon protégé.  
-- `database_visualization.php` → Page pour explorer les données XML enregistrées.  
-- `pdf_visualization.php` → Page pour consulter les scans PDF des copies des élèves.  
-- `pdfs/` → Dossier contenant les fichiers PDF des copies manuscrites.  
+- `database_visualization.php` → Page pour explorer les données XML enregistrées.
+- `get_aduite_results.php` → Page pour visualiser les détails pour chaque étudiant, divisé par type de question.  
+- `stats_results.php` → Page pour visualiser les statistiques globales. 
+- `pdfs/` → Dossier contenant les fichiers PDF des copies manuscrites. 
 - `imgs/` → Dossier contenant des images pour le site.  
 - `xmls/` → Dossier contenant les fichiers XML téléversés.
 - `utils/` → Dossier contenant les fichiers Python pour les analyses NLP.  
+- `infobdd/` → Dossier contenant des fichiers de gestion pour l'administrateur de la base de données.
+- `style/` → Dossier contenant des fichiers pour la mise en page.   
 
 ## Licence  
 
